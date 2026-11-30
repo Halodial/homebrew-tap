@@ -1,6 +1,6 @@
 cask "halodial" do
-  version "1.3.0"
-  sha256 "3bb989ab989fc3bc0c6a46a8d67372acae6020334f117d7091734468321ecf27"
+  version "1.3.1"
+  sha256 "4fb79e3fa015d1042d3fbeb2a657b5de9a35016a1d6598551d4395c872e8c279"
 
   url "https://github.com/Halodial/releases/releases/download/v#{version}/Halodial.dmg"
   name "Halodial"
